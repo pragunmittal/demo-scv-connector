@@ -12,5 +12,6 @@ import { initializeRemoteController } from '../remote-control/index'
 const connector = new Connector();
 window.addEventListener('load', () => {
     initializeConnector(connector);
+    
     initializeRemoteController(connector);
 });
